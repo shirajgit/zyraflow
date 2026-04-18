@@ -361,9 +361,8 @@ export default function ZyraFlowPage() {
       <nav className={`fixed top-0 left-0 right-0 z-50 flex items-center justify-between px-10 h-[72px] transition-all duration-300 ${scrolled ? "bg-[#030b18ee] backdrop-blur-2xl border-b border-sky-400/10" : ""}`}>
         <a href="#" className="flex items-center gap-2.5 no-underline">
           <div className="w-9 h-9 rounded-[10px] flex items-center justify-center font-syne font-black text-sm text-white relative overflow-hidden shadow-lg shadow-sky-500/20"
-            style={{ background:"linear-gradient(135deg,#38bdf8,#a855f7)" }}>
-            <span className="relative z-10">Z</span>
-            <div className="absolute inset-0 bg-gradient-to-br from-white/20 to-transparent"/>
+             >
+            <img src="/zyraflow.png" alt="" />
           </div>
           <span className="font-syne text-[18px] font-bold text-white"><span className="grad-text">Zyra</span>Flow</span>
         </a>
@@ -802,7 +801,7 @@ export default function ZyraFlowPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
             <div>
               <a href="#" className="flex items-center gap-2.5 no-underline mb-4">
-                <div className="w-9 h-9 rounded-[10px] flex items-center justify-center font-syne font-black text-sm text-white" style={{ background:"linear-gradient(135deg,#38bdf8,#a855f7)" }}>Z</div>
+                <img src="/zyraflow.png" alt="ZyraFlow" className="w-9 h-9" />
                 <span className="font-syne text-[18px] font-bold text-white"><span className="grad-text">Zyra</span>Flow</span>
               </a>
               <p className="text-[13.5px] leading-[1.7] max-w-[240px] mb-5" style={{ color:"rgba(176,210,240,0.35)" }}>AI-powered digital solutions tailored to each business's needs. Websites, web apps, automation, and more.</p>
